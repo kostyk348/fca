@@ -20,7 +20,7 @@ No ML, no GPU, no float math — deterministic, integer-only, fast on any CPU.**
 ---
 
 Built on the EAFAR paradigm (`kostyk348/eafar`): S5 fuzzy membership instead of
-boolean decisions, S3 sleep/wake region scheduling for temporal stability, S7
+Boolean decisions, S3 sleep/wake region scheduling for temporal stability, S7
 diffusion-style pre-filtering. The upscale rule itself is a cellular automaton
 over the pixel grid (AVX-FCA concept).
 
