@@ -1,6 +1,6 @@
 <div align="center">
 
-# libfca — fuzzy cellular-rule upscaling
+# libfca: fuzzy cellular-rule upscaling
 
 **CPU integer 2x upscaler for old video / anime: rule-based edge-directed
 scaling with fuzzy membership, a temporal tile cache and VSR fusion.
